@@ -1,3 +1,19 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Verif.AI</string>
+    <string name="checker_title">Verif.AI Checker</string>
+    <string name="humanizer_title">Verif.AI Humanizer</string>
+    <string name="paste_scan">PASTE TEXT TO SCAN</string>
+    <string name="paste_humanize">PASTE AI TEXT TO HUMANIZE</string>
+    <string name="scan_hint">Scan for generated text...</string>
+    <string name="humanize_hint">Enter text to make it human-like...</string>
+    <string name="scan_text">Scan Text</string>
+    <string name="humanize_text">Humanize Text</string>
+    <string name="clear">Clear</string>
+    <string name="results_panel">RESULTS PANEL</string>
+    <string name="ai_generated">AI GENERATED</string>
+    <string name="humanized_result">HUMANIZED RESULT</string>
+    <string name="copy_clipboard">Copy to Clipboard</string>
+    <string name="use_in_checker">Use in AI Checker</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
 </resources>
